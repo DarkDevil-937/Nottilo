@@ -284,4 +284,4 @@ Nottilo grows with the people who use it. Three ways to help:
 - QR codes: [QR Code generator](https://www.nayuki.io/page/qr-code-generator-library) by Project Nayuki (MIT). Icons: Material Symbols (Apache 2.0). Font: Inter (SIL OFL 1.1).
 - Netflix, Prime Video, Disney+, YouTube, Fire TV and other names belong to their owners. Nottilo is not affiliated with them.
 
-Nottilo is free to download and use. © Nottilo. The app may not be resold or redistributed under another name.
+Nottilo is free to download and use. © Nottilo. The app is open-source and can be used by anyone.
